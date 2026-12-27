@@ -1,0 +1,6 @@
+{
+  "name": "CineStream",
+  "description": "Clean movie, TV series, and live broadcast streaming app with adaptive HLS playback, Chromecast support, profiles, continue watching, and My List.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
